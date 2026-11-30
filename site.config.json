@@ -1,0 +1,28 @@
+{
+  "name": "نبض السوق",
+  "tagline": "أخبار الأسواق والذهب والاقتصاد بلغة واضحة",
+  "description": "نبض السوق منصة عربية لأخبار الأسواق المالية وأسعار الذهب والعملات والشركات العالمية، مع شرح مبسّط لما يعنيه كل خبر لمدخراتك واستثماراتك.",
+  "about": "نغطي أخبار البورصات العالمية والعربية، وأسعار الذهب والنفط والعملات، ونتائج كبرى الشركات، ونشرح أثرها على القارئ العربي بلغة بسيطة.",
+  "audience": "مهتمين بالاستثمار والأسواق المالية والذهب والعملات الرقمية في العالم العربي",
+  "lang": "ar",
+  "dir": "rtl",
+  "locale": "ar-u-nu-latn",
+  "timeZone": "Asia/Amman",
+  "url": "",
+  "theme": "finance",
+  "mark": "bars",
+  "colors": { "themeColor": "#0b1f3a", "markBg": "#c9a14a", "markFg": "#0b1f3a" },
+  "fonts": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap",
+  "contactEmail": "editor@example.com",
+  "defaultAuthor": "قسم الأسواق",
+  "perPage": 12,
+  "googleVerification": "",
+  "social": { "x": "", "facebook": "", "instagram": "", "telegram": "", "youtube": "" },
+  "categories": [
+    { "slug": "markets", "name": "أسواق المال", "description": "أخبار البورصات العالمية والعربية والمؤشرات وحركة الأسهم.", "colors": ["#0b1f3a", "#1e4f8a", "#e8d29b"] },
+    { "slug": "gold-commodities", "name": "الذهب والسلع", "description": "أسعار الذهب والفضة والنفط والسلع الأساسية وتحليل اتجاهاتها.", "colors": ["#3b2a07", "#a8781d", "#fff3cf"] },
+    { "slug": "companies-tech", "name": "شركات وتقنية", "description": "نتائج كبرى الشركات وأخبار عمالقة التكنولوجيا وأسهمهم.", "colors": ["#0d2b2b", "#1f7a6f", "#c9f2ea"] },
+    { "slug": "crypto", "name": "العملات الرقمية", "description": "البيتكوين والعملات المشفرة وتقنية البلوك تشين بلغة مبسّطة.", "colors": ["#141a3a", "#4b3fa8", "#d9d4ff"] },
+    { "slug": "global-economy", "name": "اقتصاد عالمي", "description": "الفائدة والتضخم والبنوك المركزية والقرارات التي تحرّك الاقتصاد العالمي.", "colors": ["#10243f", "#38618c", "#dbe7f5"] }
+  ]
+}

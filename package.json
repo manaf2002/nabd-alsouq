@@ -1,0 +1,20 @@
+{
+  "name": "news-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Arabic SEO-ready news magazine (Express, server-rendered)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "compression": "^1.8.0",
+    "express": "^5.1.0",
+    "gray-matter": "^4.0.3",
+    "marked": "^18.0.0",
+    "multer": "^2.0.2"
+  }
+}

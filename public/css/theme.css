@@ -1,0 +1,56 @@
+/* نبض السوق – Finance theme: navy + gold, IBM Plex Sans Arabic */
+:root {
+  --bg: #f4f6f9;
+  --surface: #ffffff;
+  --text: #0f1b2d;
+  --muted: #5b6678;
+  --border: #e1e6ee;
+  --brand: #0b1f3a;
+  --brand-ink: #ffffff;
+  --accent: #9a6b10;
+  --accent-ink: #ffffff;
+  --gold: #c9a14a;
+  --header-bg: #0b1f3a;
+  --header-text: #ffffff;
+  --nav-bg: #ffffff;
+  --nav-text: #0f1b2d;
+  --topbar-bg: #07152a;
+  --topbar-text: #aab6c8;
+  --footer-bg: #07152a;
+  --footer-text: #aab6c8;
+  --font-body: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-head: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --radius: 8px;
+}
+.site-header .header-search { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.16); }
+.site-header .header-search input { color: #fff; }
+.site-header .header-search input::placeholder { color: rgba(255,255,255,.55); }
+.site-header .header-search button { color: rgba(255,255,255,.7); }
+.brand-name { font-weight: 700; }
+.brand-tag { color: var(--gold); opacity: 1; }
+.main-nav { border-top: 0; box-shadow: 0 1px 0 var(--border); }
+.main-nav a[aria-current="page"]::after { background: var(--gold); }
+.site-header::after { content: ""; display: block; height: 3px; background: linear-gradient(90deg, var(--gold), #e9d397 50%, var(--gold)); }
+.ticker-label { background: var(--brand); color: var(--gold); }
+.ticker .dot { color: var(--gold); }
+.badge { background: #f6efdf; color: #7d560a; }
+.badge:hover { background: var(--brand); color: var(--gold); }
+.kicker { color: #7d560a; }
+.section-head::after { background: var(--gold); height: 3px; bottom: -2px; }
+.section-head h2 { font-weight: 700; }
+.hero-main { border-top: 4px solid var(--brand); }
+.hero-title { font-weight: 700; }
+.card-title, .card-h-title { font-weight: 600; }
+.num-list li::before { color: var(--gold); font-family: "IBM Plex Sans Arabic", sans-serif; }
+.ad-box { background: linear-gradient(135deg, #0b1f3a, #163a66); border: 1px solid #1d4677; }
+.ad-box strong { color: var(--gold); }
+.ad-box .btn { background: var(--gold); color: #0b1f3a; }
+.btn { background: var(--brand); }
+.btn:hover { color: #fff; }
+.prose blockquote { border-inline-start-color: var(--gold); background: #faf6ec; }
+.prose li::marker { color: var(--gold); }
+.prose a { color: #1e4f8a; }
+.share a:hover, .share button:hover { background: var(--brand); border-color: var(--brand); }
+.pagination .current { background: var(--brand); border-color: var(--brand); }
+.footer-title { color: var(--gold); }
+.admin-bar { background: var(--brand); }
