@@ -30,3 +30,11 @@
     move.style.animationDuration = secs + 's';
   }
 })();
+
+(function () {
+  var bar = document.querySelector('.sticky-bar');
+  if (!bar) return;
+  var onScroll = function () { bar.classList.toggle('scrolled', window.scrollY > 120); };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
