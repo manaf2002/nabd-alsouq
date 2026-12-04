@@ -84,3 +84,7 @@ h1, h2, h3 { font-weight: 700; }
   .prose { font-size: 18.5px; }
   .article { margin-inline: 0; }
 }
+
+/* admin bar: keep logo on one line */
+.admin-bar .brand { flex-direction: row; text-align: start; gap: 10px; }
+.admin-bar .brand-name { font-size: 20px; }
