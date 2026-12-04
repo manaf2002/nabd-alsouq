@@ -1,24 +1,24 @@
 {
-  "name": "نبض السوق",
-  "tagline": "أخبار الاقتصاد والعالم والصحة والكورة",
-  "description": "نبض السوق موقع أخبار عربي يغطي الاقتصاد والعالم والصحة وكرة القدم والأخبار المحلية.",
-  "about": "نتابع أبرز ما يحدث في الاقتصاد والعالم والصحة وكرة القدم والشأن المحلي، ونقدّمه بأسلوب صحفي رصين ومختصر.",
-  "audience": "متابعين للأخبار العامة في العالم العربي",
+  "name": "العالمية",
+  "tagline": "أخبار العالم لحظة بلحظة",
+  "description": "العالمية موقع إخباري عربي يتابع أخبار الاقتصاد والعالم والصحة والرياضة والأخبار المحلية، بلغة واضحة ومختصرة.",
+  "about": "نتابع أبرز الأحداث في العالم العربي والعالم، من الاقتصاد والسياسة إلى الصحة والرياضة والشأن المحلي، ونقدّمها بأسلوب صحفي واضح ومختصر.",
+  "audience": "متابعين للأخبار العامة في العالم العربي، من مختلف الأعمار والاهتمامات",
   "lang": "ar",
   "dir": "rtl",
   "locale": "ar-u-nu-latn",
   "timeZone": "Asia/Amman",
   "url": "",
   "theme": "editorial",
-  "mark": "bars",
+  "mark": "orbit",
   "colors": {
     "themeColor": "#ffffff",
-    "markBg": "#c9a14a",
-    "markFg": "#0b1f3a"
+    "markBg": "#0b4f8a",
+    "markFg": "#ffffff"
   },
   "fonts": "https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap",
   "contactEmail": "editor@example.com",
-  "defaultAuthor": "قسم الأسواق",
+  "defaultAuthor": "فريق التحرير",
   "perPage": 12,
   "googleVerification": "",
   "social": {

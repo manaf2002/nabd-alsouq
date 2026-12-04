@@ -58,7 +58,7 @@ app.get('/favicon.ico', (req, res) => res.redirect(301, '/favicon.svg'));
 app.get('/cover/:slug.svg', (req, res) => {
   const a = store.get(req.params.slug);
   const c = (a && config.categories.find((x) => x.slug === a.category)) || config.categories[0];
-  const svg = coverSvg({ seed: req.params.slug, type: config.mark, colors: c.colors || ['#222', '#444', '#fff'] });
+  const svg = coverSvg({ seed: req.params.slug, type: config.coverStyle || config.mark, colors: c.colors || ['#222', '#444', '#fff'] });
   res.type('image/svg+xml').set('Cache-Control', 'public, max-age=86400').send(svg);
 });
 

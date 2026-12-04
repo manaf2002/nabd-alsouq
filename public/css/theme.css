@@ -1,6 +1,5 @@
-/* نبض السوق – Editorial newspaper theme (same layout as مدار) with its own accent */
+/* العالمية – Editorial newspaper theme: paper white, ink black, red accent, Naskh headlines */
 :root {
-  --ticker-bg: #0b1f3a;
   --bg: #faf9f6;
   --surface: #ffffff;
   --text: #121212;
@@ -8,15 +7,15 @@
   --border: #e4e1da;
   --brand: #121212;
   --brand-ink: #ffffff;
-  --accent: #a8781e;
+  --accent: #0b4f8a;
   --accent-ink: #ffffff;
   --header-bg: #ffffff;
   --header-text: #121212;
   --nav-bg: #ffffff;
   --nav-text: #121212;
-  --topbar-bg: #0b1f3a;
+  --topbar-bg: #121212;
   --topbar-text: #bdbdbd;
-  --footer-bg: #0b1f3a;
+  --footer-bg: #121212;
   --footer-text: #bdbdbd;
   --font-body: "Noto Sans Arabic", system-ui, sans-serif;
   --font-head: "Noto Naskh Arabic", "Noto Sans Arabic", serif;
