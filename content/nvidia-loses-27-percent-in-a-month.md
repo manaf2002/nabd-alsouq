@@ -9,6 +9,8 @@ excerpt: "Nvidia closed at $125.57 after a 5.46% drop, close to its 52-week low,
 tags: ["Nvidia", "Nvidia stock", "stock markets", "chips", "Nasdaq"]
 author: "Editorial Team"
 featured: true
+image: "/images/news/nvidia-hq.jpg"
+imageAlt: "Nvidia headquarters"
 ---
 **Nvidia** stock came under fresh selling pressure, closing Thursday 10 December at **$125.57**, down **5.46%**, its lowest close since 20 November.
 

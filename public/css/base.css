@@ -384,3 +384,35 @@ html[lang="en"] .prose h2, html[lang="en"] .prose h3, html[lang="en"] .article-d
   .toplinks { display: flex; }
   .toplinks a:not(.lang-switch) { display: none; }
 }
+
+/* whole-image covers over a blurred backdrop */
+.hero-media, .card-media, .card-h-media, .article-cover { position: relative; background: #111; }
+.bgblur { position: absolute; inset: -30px; background-size: cover; background-position: center; filter: blur(22px) brightness(.72) saturate(1.1); z-index: 0; }
+img.fit { position: relative; z-index: 1; object-fit: contain !important; }
+/* doctor promo on the home page */
+.promo { margin-top: 8px; margin-bottom: 40px; }
+.promo-card { display: grid; grid-template-columns: 300px 1fr; gap: 0; background: var(--surface, #fff); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,.06); }
+.promo-media { display: block; background: #111; }
+.promo-media img { width: 100%; height: 100%; max-height: 420px; object-fit: cover; object-position: center 20%; display: block; }
+.promo-body { padding: 28px 32px; display: flex; flex-direction: column; justify-content: center; gap: 10px; }
+.promo-kicker { color: var(--accent); font-weight: 700; font-size: 15px; }
+.promo-title { font-size: clamp(24px, 3vw, 34px); line-height: 1.3; margin: 0; }
+.promo-title a { color: inherit; }
+.promo-text { margin: 0; color: var(--muted); font-size: 17px; line-height: 1.8; }
+.promo-points { margin: 4px 0 0; padding-inline-start: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 20px; font-size: 15px; }
+.promo-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+.promo-cta .btn { display: inline-block; padding: 11px 22px; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; }
+.promo-cta .btn-wa { background: #1fa855; }
+.promo-videos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 18px auto 0; max-width: 860px; }
+.promo-video { margin: 0; }
+.promo-video video { width: 100%; aspect-ratio: 9 / 16; max-height: 520px; object-fit: cover; background: #000; border-radius: var(--radius); display: block; }
+.promo-video figcaption { margin-top: 8px; font-size: 15px; font-weight: 600; text-align: center; }
+.promo-video figcaption a { color: inherit; }
+@media (max-width: 760px) {
+  .promo-card { grid-template-columns: 1fr; }
+  .promo-media img { max-height: 360px; }
+  .promo-body { padding: 20px; }
+  .promo-points { grid-template-columns: 1fr; }
+  .promo-videos { grid-template-columns: repeat(3, 72%); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
+  .promo-video { scroll-snap-align: start; }
+}

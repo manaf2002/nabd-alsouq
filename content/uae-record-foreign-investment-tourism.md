@@ -8,6 +8,8 @@ date: "2026-12-12T14:15:00+03:00"
 excerpt: "Ninth in the world for foreign direct investment and second for new projects, with about 19.6 million international visitors to Dubai. A look at the UAE’s economic numbers."
 tags: ["UAE", "investment", "UAE tourism", "UNCTAD", "Gulf economy"]
 author: "Editorial Team"
+image: "/media/uae-burj-khalifa-dubai.jpg"
+imageAlt: "Burj Khalifa in Dubai, UAE"
 ---
 The **UAE** continues to strengthen its position as a global hub for business and tourism, according to the latest international data.
 

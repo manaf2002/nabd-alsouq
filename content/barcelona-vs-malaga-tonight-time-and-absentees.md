@@ -8,6 +8,8 @@ date: "2026-12-12T13:45:00+03:00"
 excerpt: "Kick-off time and TV channel for Barcelona vs Málaga today, plus the main absentees for both sides ahead of LaLiga round 16."
 tags: ["Barcelona vs Málaga", "Barcelona kick-off time", "LaLiga", "Barcelona injuries"]
 author: "Editorial Team"
+image: "/media/barcelona-malaga-matchday.jpg"
+imageAlt: "Barcelona vs Málaga matchday graphic"
 ---
 ## Match details
 

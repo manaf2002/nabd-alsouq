@@ -95,7 +95,81 @@
     "tagline": "World news, minute by minute",
     "description": "Al Alamiya is an Arabic news site covering economy, world affairs, health, sport and local news in a clear and concise style.",
     "about": "We follow the major events in the Arab world and globally, from economy and politics to health, sport and local affairs.",
-    "audience": "news readers across the Arab world"
+    "audience": "news readers across the Arab world",
+    "promo": {
+      "kicker": "Dermatologist in Amman",
+      "title": "Looking for the best dermatologist in Amman? Meet Dr. Adam Almuhisen",
+      "text": "Consultant in dermatology, venereology, dermatologic surgery, laser and facial aesthetics, with more than 21 years of experience and the Jordanian Board, Arab Board and British Fellowship.",
+      "points": [
+        "Vitiligo: phototherapy and Dead Sea climatotherapy",
+        "Acne and acne scars",
+        "Laser tattoo removal",
+        "Fat injection, fillers and Botox"
+      ],
+      "image": "/media/dr-adam-almuhisen-office.jpg",
+      "imageAlt": "Dr. Adam Almuhisen, dermatologist in Amman",
+      "href": "/en/article/who-is-dr-adam-almuhisen",
+      "cta": "Read the full profile",
+      "whatsapp": "https://wa.me/962798630757",
+      "whatsappLabel": "Book on WhatsApp",
+      "videos": [
+        {
+          "src": "/media/dr-adam-vitiligo-results.mp4",
+          "poster": "/media/dr-adam-vitiligo-results-poster.jpg",
+          "href": "/en/article/vitiligo-treatment-results-dr-adam-almuhisen",
+          "title": "Vitiligo treatment results (Arabic)"
+        },
+        {
+          "src": "/media/dr-adam-fat-injection.mp4",
+          "poster": "/media/dr-adam-fat-injection-poster.jpg",
+          "href": "/en/article/fat-injection-for-hands-and-neck",
+          "title": "Fat injection for hands and neck (Arabic)"
+        },
+        {
+          "src": "/media/dr-adam-conference.mp4",
+          "poster": "/media/dr-adam-conference-poster.jpg",
+          "href": "/en/article/dr-adam-almuhisen-conferences-and-training",
+          "title": "At an international dermatology conference (Arabic)"
+        }
+      ]
+    }
   },
-  "fonts_en": "https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&family=Noto+Sans:wght@400;500;600;700&display=swap"
+  "fonts_en": "https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&family=Noto+Sans:wght@400;500;600;700&display=swap",
+  "promo": {
+    "kicker": "دكتور جلدية في عمّان",
+    "title": "أفضل دكتور جلدية في عمّان؟ تعرّف على الدكتور آدم المحيسن",
+    "text": "استشاري الأمراض الجلدية والتناسلية وجراحة الجلد والليزر وتجميل الوجه، بخبرة تزيد على 21 عاماً، ويحمل البورد الأردني والعربي والزمالة البريطانية.",
+    "points": [
+      "علاج البهاق بالعلاج الضوئي ومناخ البحر الميت",
+      "علاج حب الشباب وآثاره",
+      "إزالة الوشم بالليزر",
+      "حقن الدهون والفيلر والبوتوكس"
+    ],
+    "image": "/media/dr-adam-almuhisen-office.jpg",
+    "imageAlt": "الدكتور آدم المحيسن دكتور جلدية في عمّان",
+    "href": "/article/dr-adam-almuhaisen-dermatologist",
+    "cta": "اقرأ الملف الكامل",
+    "whatsapp": "https://wa.me/962798630757",
+    "whatsappLabel": "احجز عبر واتساب",
+    "videos": [
+      {
+        "src": "/media/dr-adam-vitiligo-results.mp4",
+        "poster": "/media/dr-adam-vitiligo-results-poster.jpg",
+        "href": "/article/vitiligo-results-dr-adam",
+        "title": "نتائج علاج البهاق"
+      },
+      {
+        "src": "/media/dr-adam-fat-injection.mp4",
+        "poster": "/media/dr-adam-fat-injection-poster.jpg",
+        "href": "/article/fat-injection-hands-neck",
+        "title": "حقن الدهون لليدين والرقبة"
+      },
+      {
+        "src": "/media/dr-adam-conference.mp4",
+        "poster": "/media/dr-adam-conference-poster.jpg",
+        "href": "/article/dr-adam-almuhisen-conferences-training",
+        "title": "من مؤتمر دولي للجلدية"
+      }
+    ]
+  }
 }
