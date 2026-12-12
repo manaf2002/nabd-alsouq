@@ -34,7 +34,7 @@ author: "فريق التحرير"
 
 ## أين تجد دكتور جلدية؟
 
-من أطباء الجلدية في عمّان [الدكتور آدم المحيسن](/article/dr-adam-almuhaisen)، استشاري الأمراض الجلدية والليزر. [اقرأ ملفه الكامل](https://almadar-new.com/article/dr-adam-almuhaisen).
+من أطباء الجلدية في عمّان [الدكتور آدم المحيسن](/article/dr-adam-almuhaisen-dermatologist)، استشاري الأمراض الجلدية والليزر. [اقرأ ملفه الكامل](https://almadar-new.com/article/dr-adam-almuhaisen).
 
 ---
 
