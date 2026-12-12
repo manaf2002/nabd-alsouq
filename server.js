@@ -20,7 +20,7 @@ const DATA_DIR = process.env.DATA_DIR || process.env.RAILWAY_VOLUME_MOUNT_PATH |
 const ADMIN_USER = process.env.ADMIN_USER || 'admin';
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || '';
 
-const store = new Store({ seedDir: path.join(ROOT, 'content'), dataDir: DATA_DIR, root: ROOT });
+const store = new Store({ seedDir: path.join(ROOT, 'content'), dataDir: DATA_DIR, root: ROOT, defaultLang: config.lang });
 store.init();
 console.log(`[${config.name}] ${store.articles.length} articles loaded from ${store.articlesDir}${store.persistent ? ' (persistent volume)' : ''}`);
 
@@ -62,65 +62,115 @@ app.get('/cover/:slug.svg', (req, res) => {
   res.type('image/svg+xml').set('Cache-Control', 'public, max-age=86400').send(svg);
 });
 
+// ---------- languages ----------
+const LANGS = [config.lang, ...(config.en ? ['en'] : [])];
+function localize(lang) {
+  if (lang === config.lang) return { ...config };
+  const e = config.en || {};
+  return {
+    ...config, ...e,
+    lang: 'en', dir: 'ltr', locale: e.locale || 'en-GB',
+    name: e.name || config.name, tagline: e.tagline || '', description: e.description || config.description,
+    homeTitle: e.homeTitle, homeDescription: e.homeDescription,
+    categories: config.categories.map((c) => ({ ...c, name: c.name_en || c.name, description: c.description_en || c.description })),
+  };
+}
+const LCONF = Object.fromEntries(LANGS.map((l) => [l, localize(l)]));
+const scoped = (lang) => ({
+  published: (now) => store.published(now).filter((a) => a.lang === lang),
+  search: (q) => store.search(q).filter((a) => a.lang === lang),
+  get: (slug) => store.get(slug),
+  html: (a, host) => store.html(a, host),
+  translation: (a) => store.translation(a),
+  articles: store.articles,
+});
+
 // ---------- public pages ----------
 const html = (res, body, status = 200) => res.status(status).type('html').send(body);
 const pageNum = (req) => Math.max(1, parseInt(req.query.page, 10) || 1);
-
-app.get('/', (req, res) => html(res, R.home(res.locals.ctx)));
-
-app.get('/article/:slug', (req, res, next) => {
-  const ctx = res.locals.ctx;
-  const a = store.get(req.params.slug);
-  if (!a || a.date > ctx.now) return next();
-  const host = ctx.base.replace(/^https?:\/\//, '');
-  html(res, R.article(ctx, a, store.html(a, host)));
-});
-
-app.get('/category/:slug', (req, res, next) => {
-  const ctx = res.locals.ctx;
-  const c = config.categories.find((x) => x.slug === req.params.slug);
-  if (!c) return next();
-  const items = store.published(ctx.now).filter((a) => a.category === c.slug);
-  const href = `/category/${encodeURIComponent(c.slug)}`;
-  html(res, R.listing(ctx, {
-    heading: c.name, intro: c.description, items, page: pageNum(req), perPage: config.perPage || 12,
-    baseHref: href, canonical: href, title: c.name, description: c.description,
-  }));
-});
-
-app.get('/search', (req, res) => {
-  const ctx = res.locals.ctx;
-  const q = String(req.query.q || '').trim().slice(0, 100);
-  const T = require('./lib/i18n')(config.lang);
-  const items = q ? store.search(q) : [];
-  html(res, R.listing(ctx, {
-    heading: q ? T.searchResults(q) : T.search, items, page: pageNum(req), perPage: config.perPage || 12,
-    baseHref: `/search?q=${encodeURIComponent(q)}`, canonical: '/search', title: q ? T.searchResults(q) : T.search,
-    noindex: true, q, count: q ? T.searchCount(items.length) : '',
-  }));
-});
-
 const PAGES = ['about', 'contact', 'privacy', 'advertise'];
-app.get('/:page', (req, res, next) => {
-  if (!PAGES.includes(req.params.page)) return next();
-  const file = path.join(ROOT, 'pages', `${req.params.page}.md`);
-  if (!fs.existsSync(file)) return next();
-  const { data, content } = matter(fs.readFileSync(file, 'utf8'));
-  const fill = (s) => String(s)
-    .replaceAll('{{name}}', config.name)
-    .replaceAll('{{email}}', config.contactEmail || '')
-    .replaceAll('{{url}}', res.locals.ctx.base)
-    .replaceAll('{{about}}', config.about || config.description)
-    .replaceAll('{{audience}}', config.audience || '');
-  html(res, R.staticPage(res.locals.ctx, { title: fill(data.title), html: marked.parse(fill(content)), slug: req.params.page }));
-});
+const xmlEsc = (s) => String(s).replace(/[<>&'"]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', "'": '&apos;', '"': '&quot;' }[c]));
+const artPath = (a) => `${a.lang === 'en' ? '/en' : ''}/article/${encodeURIComponent(a.slug)}`;
+
+function publicRouter(lang) {
+  const r = express.Router();
+  const prefix = lang === config.lang ? '' : '/' + lang;
+  const conf = LCONF[lang];
+  const T = require('./lib/i18n')(lang);
+  r.use((req, res, next) => {
+    res.locals.ctx = { ...res.locals.ctx, config: conf, prefix, lang, store: scoped(lang), path: prefix + req.path };
+    next();
+  });
+
+  r.get('/', (req, res) => html(res, R.home(res.locals.ctx)));
+
+  r.get('/article/:slug', (req, res, next) => {
+    const ctx = res.locals.ctx;
+    const a = store.get(req.params.slug);
+    if (!a || a.date > ctx.now) return next();
+    if (a.lang !== lang) return res.redirect(301, artPath(a));
+    const host = ctx.base.replace(/^https?:\/\//, '');
+    html(res, R.article(ctx, a, store.html(a, host)));
+  });
+
+  r.get('/category/:slug', (req, res, next) => {
+    const ctx = res.locals.ctx;
+    const c = conf.categories.find((x) => x.slug === req.params.slug);
+    if (!c) return next();
+    const items = ctx.store.published(ctx.now).filter((a) => a.category === c.slug);
+    const href = `${prefix}/category/${encodeURIComponent(c.slug)}`;
+    html(res, R.listing(ctx, {
+      heading: c.name, intro: c.description, items, page: pageNum(req), perPage: config.perPage || 12,
+      baseHref: href, canonical: href, title: c.name, description: c.description,
+    }));
+  });
+
+  r.get('/search', (req, res) => {
+    const ctx = res.locals.ctx;
+    const q = String(req.query.q || '').trim().slice(0, 100);
+    const items = q ? ctx.store.search(q) : [];
+    html(res, R.listing(ctx, {
+      heading: q ? T.searchResults(q) : T.search, items, page: pageNum(req), perPage: config.perPage || 12,
+      baseHref: `${prefix}/search?q=${encodeURIComponent(q)}`, canonical: `${prefix}/search`, title: q ? T.searchResults(q) : T.search,
+      noindex: true, q, count: q ? T.searchCount(items.length) : '',
+    }));
+  });
+
+  r.get('/feed.xml', (req, res) => {
+    const ctx = res.locals.ctx;
+    const b = ctx.base;
+    const items = ctx.store.published(ctx.now).slice(0, 30).map((a) => {
+      const cat = conf.categories.find((c) => c.slug === a.category);
+      const link = b + artPath(a);
+      return `<item><title>${xmlEsc(a.title)}</title><link>${xmlEsc(link)}</link><guid isPermaLink="true">${xmlEsc(link)}</guid><pubDate>${a.date.toUTCString()}</pubDate>${cat ? `<category>${xmlEsc(cat.name)}</category>` : ''}<description>${xmlEsc(a.excerpt)}</description><enclosure url="${xmlEsc(R.abs(ctx, a.image || '/og-default.png'))}" type="image/${(a.image || '.png').split('.').pop().replace('jpg', 'jpeg')}" length="0"/></item>`;
+    });
+    res.type('application/rss+xml').send(`<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${xmlEsc(conf.name)}</title><link>${b}${prefix}/</link><description>${xmlEsc(conf.description)}</description><language>${lang}</language><atom:link href="${b}${prefix}/feed.xml" rel="self" type="application/rss+xml"/>\n${items.join('\n')}\n</channel></rss>`);
+  });
+
+  r.get('/:page', (req, res, next) => {
+    if (!PAGES.includes(req.params.page)) return next();
+    const file = lang === config.lang ? path.join(ROOT, 'pages', `${req.params.page}.md`) : path.join(ROOT, 'pages', lang, `${req.params.page}.md`);
+    if (!fs.existsSync(file)) return next();
+    const { data, content } = matter(fs.readFileSync(file, 'utf8'));
+    const fill = (s) => String(s)
+      .replaceAll('{{name}}', conf.name)
+      .replaceAll('{{email}}', config.contactEmail || '')
+      .replaceAll('{{url}}', res.locals.ctx.base)
+      .replaceAll('{{about}}', conf.about || conf.description)
+      .replaceAll('{{audience}}', conf.audience || '');
+    html(res, R.staticPage(res.locals.ctx, { title: fill(data.title), html: marked.parse(fill(content)), slug: req.params.page }));
+  });
+  return r;
+}
+
+for (const l of LANGS) if (l !== config.lang) app.use('/' + l, publicRouter(l));
+const mainRouter = publicRouter(config.lang);
+app.use((req, res, next) => (LANGS.some((l) => l !== config.lang && (req.path === '/' + l || req.path.startsWith('/' + l + '/'))) ? next() : mainRouter(req, res, next)));
 
 // ---------- SEO feeds ----------
-const xmlEsc = (s) => String(s).replace(/[<>&'"]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', "'": '&apos;', '"': '&quot;' }[c]));
-
 app.get('/robots.txt', (req, res) => {
   const b = res.locals.ctx.base;
-  res.type('text/plain').send(`User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /search\n\nSitemap: ${b}/sitemap.xml\nSitemap: ${b}/news-sitemap.xml\n`);
+  res.type('text/plain').send(`User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /search\nDisallow: /en/search\n\nSitemap: ${b}/sitemap.xml\nSitemap: ${b}/news-sitemap.xml\n`);
 });
 
 app.get('/sitemap.xml', (req, res) => {
@@ -128,35 +178,39 @@ app.get('/sitemap.xml', (req, res) => {
   const b = ctx.base;
   const pub = store.published(ctx.now);
   const latest = pub[0] ? pub[0].date.toISOString() : new Date().toISOString();
-  const urls = [
-    `<url><loc>${b}/</loc><lastmod>${latest}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>`,
-    ...config.categories.map((c) => {
-      const last = pub.find((a) => a.category === c.slug);
-      return `<url><loc>${b}/category/${xmlEsc(encodeURIComponent(c.slug))}</loc>${last ? `<lastmod>${last.date.toISOString()}</lastmod>` : ''}<changefreq>daily</changefreq><priority>0.8</priority></url>`;
-    }),
-    ...pub.map((a) => `<url><loc>${b}/article/${xmlEsc(encodeURIComponent(a.slug))}</loc><lastmod>${(a.updated || a.date).toISOString()}</lastmod>${a.image ? `<image:image><image:loc>${xmlEsc(R.abs(ctx, a.image))}</image:loc></image:image>` : ''}</url>`),
-    ...PAGES.map((p) => `<url><loc>${b}/${p}</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>`),
-  ];
-  res.type('application/xml').send(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls.join('\n')}\n</urlset>`);
+  const pfx = (l) => (l === config.lang ? '' : '/' + l);
+  const altLinks = (paths) => (LANGS.length > 1 ? Object.entries(paths).map(([l, p]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${xmlEsc(b + p)}"/>`).join('') + (paths[config.lang] ? `<xhtml:link rel="alternate" hreflang="x-default" href="${xmlEsc(b + paths[config.lang])}"/>` : '') : '');
+  const both = (p) => Object.fromEntries(LANGS.map((l) => [l, pfx(l) + p]));
+  const urls = [];
+  for (const l of LANGS) {
+    const home = both('/');
+    urls.push(`<url><loc>${b}${home[l]}</loc>${altLinks(home)}<lastmod>${latest}</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>`);
+    for (const c of config.categories) {
+      const cp = both(`/category/${encodeURIComponent(c.slug)}`);
+      const last = pub.find((a) => a.category === c.slug && a.lang === l);
+      urls.push(`<url><loc>${xmlEsc(b + cp[l])}</loc>${altLinks(cp)}${last ? `<lastmod>${last.date.toISOString()}</lastmod>` : ''}<changefreq>daily</changefreq><priority>0.8</priority></url>`);
+    }
+    for (const pg of PAGES) {
+      if (l !== config.lang && !fs.existsSync(path.join(ROOT, 'pages', l, pg + '.md'))) continue;
+      urls.push(`<url><loc>${b}${pfx(l)}/${pg}</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>`);
+    }
+  }
+  for (const a of pub) {
+    if (a.canonical) continue;
+    const tr = store.translation(a);
+    const alts = tr && tr.date <= ctx.now && !tr.canonical ? altLinks({ [a.lang]: artPath(a), [tr.lang]: artPath(tr) }) : '';
+    urls.push(`<url><loc>${xmlEsc(b + artPath(a))}</loc>${alts}<lastmod>${(a.updated || a.date).toISOString()}</lastmod>${a.image ? `<image:image><image:loc>${xmlEsc(R.abs(ctx, a.image))}</image:loc></image:image>` : ''}</url>`);
+  }
+  res.type('application/xml').send(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>`);
 });
 
 // Google News sitemap: articles from the last 48 hours
 app.get('/news-sitemap.xml', (req, res) => {
   const ctx = res.locals.ctx;
   const cutoff = ctx.now - 48 * 3600e3;
-  const recent = store.published(ctx.now).filter((a) => a.date >= cutoff).slice(0, 1000);
-  const items = recent.map((a) => `<url><loc>${ctx.base}/article/${xmlEsc(encodeURIComponent(a.slug))}</loc><news:news><news:publication><news:name>${xmlEsc(config.name)}</news:name><news:language>${config.lang}</news:language></news:publication><news:publication_date>${a.date.toISOString()}</news:publication_date><news:title>${xmlEsc(a.title)}</news:title></news:news></url>`);
+  const recent = store.published(ctx.now).filter((a) => a.date >= cutoff && !a.canonical).slice(0, 1000);
+  const items = recent.map((a) => `<url><loc>${xmlEsc(ctx.base + artPath(a))}</loc><news:news><news:publication><news:name>${xmlEsc(LCONF[a.lang] ? LCONF[a.lang].name : config.name)}</news:name><news:language>${a.lang}</news:language></news:publication><news:publication_date>${a.date.toISOString()}</news:publication_date><news:title>${xmlEsc(a.title)}</news:title></news:news></url>`);
   res.type('application/xml').send(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n${items.join('\n')}\n</urlset>`);
-});
-
-app.get('/feed.xml', (req, res) => {
-  const ctx = res.locals.ctx;
-  const b = ctx.base;
-  const items = store.published(ctx.now).slice(0, 30).map((a) => {
-    const cat = config.categories.find((c) => c.slug === a.category);
-    return `<item><title>${xmlEsc(a.title)}</title><link>${b}/article/${xmlEsc(encodeURIComponent(a.slug))}</link><guid isPermaLink="true">${b}/article/${xmlEsc(encodeURIComponent(a.slug))}</guid><pubDate>${a.date.toUTCString()}</pubDate>${cat ? `<category>${xmlEsc(cat.name)}</category>` : ''}<description>${xmlEsc(a.excerpt)}</description><enclosure url="${xmlEsc(R.abs(ctx, a.image || '/og-default.png'))}" type="image/${(a.image || '.png').split('.').pop().replace('jpg', 'jpeg')}" length="0"/></item>`;
-  });
-  res.type('application/rss+xml').send(`<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${xmlEsc(config.name)}</title><link>${b}/</link><description>${xmlEsc(config.description)}</description><language>${config.lang}</language><atom:link href="${b}/feed.xml" rel="self" type="application/rss+xml"/>\n${items.join('\n')}\n</channel></rss>`);
 });
 
 // ---------- admin ----------
@@ -227,6 +281,8 @@ admin.post('/save', upload.single('imageFile'), (req, res) => {
     tags: String(b.tags || '').split(/[,،]/).map((t) => t.trim()).filter(Boolean),
     featured: Boolean(b.featured),
     sponsored: Boolean(b.sponsored),
+    lang: b.lang === 'en' ? 'en' : config.lang,
+    translationOf: String(b.translationOf || '').trim(),
     body: String(b.body || ''),
   };
   const original = String(b.originalSlug || '');

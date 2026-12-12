@@ -41,6 +41,15 @@ author: "فريق التحرير"
 - [الموقع الرسمي للدكتور آدم المحيسن](https://dradammohiesen.com/)
 - [كيف تعرف أن مشكلتك تحتاج دكتور جلدية؟](/article/signs-you-need-dermatologist)
 
+
+## اقرأ أيضاً عن الدكتور آدم المحيسن
+
+- [الدكتور آدم المحيسن.. سفير الجلدية في قلب البحر الميت](/article/dr-adam-almuhisen-dead-sea-therapy)
+- [نتائج علاج البهاق (فيديو)](/article/vitiligo-results-dr-adam)
+- [حقن الدهون الذاتية لليدين والرقبة (فيديو)](/article/fat-injection-hands-neck)
+- [بين المؤتمرات الدولية وتدريب الأطباء](/article/dr-adam-almuhisen-conferences-training)
+- [كيف تختار أفضل طبيب جلدية في عمّان؟](/article/best-dermatologist-amman) · [علاج وردية الأنف](/article/rosacea-nose-treatment) · [إزالة الوشم بالليزر](/article/tattoo-removal-laser-amman) · [الفراكشنال ليزر](/article/fractional-laser) · [محفزات الكولاجين](/article/collagen-stimulators-calcium)
+
 ---
 
 ## للحجز والتواصل مع الدكتور آدم المحيسن

@@ -37,7 +37,9 @@
         "#0e2a3b",
         "#2f6d8f",
         "#e3f1f8"
-      ]
+      ],
+      "name_en": "Economy",
+      "description_en": "Markets, prices, energy and the economic decisions that affect your daily life."
     },
     {
       "slug": "world",
@@ -47,7 +49,9 @@
         "#1b1b1b",
         "#4a4a4a",
         "#f2f2f2"
-      ]
+      ],
+      "name_en": "World",
+      "description_en": "Top political and international stories from the Arab world and beyond."
     },
     {
       "slug": "health",
@@ -57,7 +61,9 @@
         "#08302f",
         "#1f8c88",
         "#dcf7f6"
-      ]
+      ],
+      "name_en": "Health",
+      "description_en": "Reliable health information and practical everyday advice."
     },
     {
       "slug": "football",
@@ -67,7 +73,9 @@
         "#0c2b17",
         "#2f8a4d",
         "#e1f5e8"
-      ]
+      ],
+      "name_en": "Football",
+      "description_en": "Football news from the top leagues and Arab football."
     },
     {
       "slug": "local",
@@ -77,7 +85,17 @@
         "#3b1010",
         "#b3121d",
         "#ffe3e3"
-      ]
+      ],
+      "name_en": "Local",
+      "description_en": "News from Jordan and the local scene."
     }
-  ]
+  ],
+  "en": {
+    "name": "Al Alamiya",
+    "tagline": "World news, minute by minute",
+    "description": "Al Alamiya is an Arabic news site covering economy, world affairs, health, sport and local news in a clear and concise style.",
+    "about": "We follow the major events in the Arab world and globally, from economy and politics to health, sport and local affairs.",
+    "audience": "news readers across the Arab world"
+  },
+  "fonts_en": "https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&family=Noto+Sans:wght@400;500;600;700&display=swap"
 }
