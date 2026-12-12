@@ -12,7 +12,7 @@ featured: true
 image: "/images/news/dr-adam-almuhaisen-portrait.jpg"
 imagePos: "center 22%"
 imageAlt: "Dr. Adam Almuhisen, dermatologist in Jordan"
-physician: {"name": "Dr. Adam Almuhisen", "alternateName": ["Dr. Adam Almuhaisen", "Adam Almuhisen", "Adam Mohiesen", "الدكتور آدم المحيسن"], "specialty": "Dermatology", "city": "Amman", "country": "JO", "street": "Mecca Mall, Samer Burhum Building, First Floor", "phone": "+962798630757", "sameAs": ["https://dradammohiesen.com/", "https://www.facebook.com/DrAdamAlmuhisen", "https://www.instagram.com/dr_adam_almuhisen", "https://www.youtube.com/channel/UCQxbta7uzI24eb3tSipCgLA"], "services": ["Vitiligo treatment", "NB-UVB phototherapy", "Dead Sea climatotherapy", "Laser scar and tattoo removal", "Autologous fat injection", "Fillers and Botox", "Ozone therapy"]}
+physician: {"name": "Dr. Adam Almuhisen", "alternateName": ["Adam's Clinic", "عيادة الدكتور آدم المحيسن", "Dr. Adam Almuhaisen", "Adam Almuhisen", "Adam Mohiesen", "الدكتور آدم المحيسن"], "specialty": "Dermatology", "city": "Amman", "country": "JO", "street": "Muhammad Suleiman St., Mecca Mall, Samer Burhum Building, First Floor", "phone": "+962796667616", "sameAs": ["https://dradammohiesen.com/", "https://www.facebook.com/DrAdamAlmuhisen", "https://www.instagram.com/dr_adam_almuhisen", "https://www.youtube.com/channel/UCQxbta7uzI24eb3tSipCgLA"], "services": ["Vitiligo treatment", "NB-UVB phototherapy", "Dead Sea climatotherapy", "Laser scar and tattoo removal", "Autologous fat injection", "Fillers and Botox", "Ozone therapy"]}
 ---
 **Dr. Adam Almuhisen** (الدكتور آدم المحيسن) is a **dermatologist** in Jordan and a consultant in dermatology and venereology, dermatologic surgery, laser and facial aesthetics.
 
@@ -53,8 +53,10 @@ physician: {"name": "Dr. Adam Almuhisen", "alternateName": ["Dr. Adam Almuhaisen
 
 ## Book an appointment with Dr. Adam Almuhisen
 
-- **Address:** Amman – Mecca Mall, Samer Burhum Building, First Floor
-- **Phone:** [0798630757](tel:+962798630757)
+- **Clinic:** Adam's Clinic (Dr. Adam Almuhisen)
+- **Address:** Amman – Muhammad Suleiman St., Mecca Mall, Samer Burhum Building, First Floor
+- **Map:** [Adam's Clinic on Google Maps](https://www.google.com/maps/search/?api=1&query=Adam%27s%20Clinic%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%A7%D8%AF%D9%85%20%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B3%D9%86%20%D8%B9%D9%85%D8%A7%D9%86)
+- **Phone:** [0796667616](tel:+962796667616)
 - **WhatsApp:** [Book on WhatsApp](https://wa.me/962798630757)
 - **Hours:** 10 am to 6 pm, every day except Friday
 - **Official website:** [dradammohiesen.com](https://dradammohiesen.com/)

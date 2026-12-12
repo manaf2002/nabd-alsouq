@@ -43,8 +43,10 @@ Among the dermatologists in Amman is [Dr. Adam Almuhisen](/en/article/who-is-dr-
 
 ## Book an appointment with Dr. Adam Almuhisen
 
-- **Address:** Amman – Mecca Mall, Samer Burhum Building, First Floor
-- **Phone:** [0798630757](tel:+962798630757)
+- **Clinic:** Adam's Clinic (Dr. Adam Almuhisen)
+- **Address:** Amman – Muhammad Suleiman St., Mecca Mall, Samer Burhum Building, First Floor
+- **Map:** [Adam's Clinic on Google Maps](https://www.google.com/maps/search/?api=1&query=Adam%27s%20Clinic%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%A7%D8%AF%D9%85%20%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B3%D9%86%20%D8%B9%D9%85%D8%A7%D9%86)
+- **Phone:** [0796667616](tel:+962796667616)
 - **WhatsApp:** [Book on WhatsApp](https://wa.me/962798630757)
 - **Hours:** 10 am to 6 pm, every day except Friday
 - **Official website:** [dradammohiesen.com](https://dradammohiesen.com/)
