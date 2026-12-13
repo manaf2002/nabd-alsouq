@@ -107,6 +107,29 @@
       "whatsapp": "https://wa.me/962798630757",
       "whatsappLabel": "Book on WhatsApp",
       "compact": true
+    },
+    "homeVideos": {
+      "title": "Videos",
+      "items": [
+        {
+          "src": "/media/dr-adam-vitiligo-results.mp4",
+          "poster": "/media/dr-adam-vitiligo-results-poster.jpg",
+          "href": "/en/article/vitiligo-treatment-results-dr-adam-almuhisen",
+          "title": "Vitiligo treatment results with Dr. Adam Almuhisen (Arabic)"
+        },
+        {
+          "src": "/media/dr-adam-fat-injection.mp4",
+          "poster": "/media/dr-adam-fat-injection-poster.jpg",
+          "href": "/en/article/fat-injection-for-hands-and-neck",
+          "title": "Fat injection for hands and neck (Arabic)"
+        },
+        {
+          "src": "/media/dr-adam-conference.mp4",
+          "poster": "/media/dr-adam-conference-poster.jpg",
+          "href": "/en/article/dr-adam-almuhisen-conferences-and-training",
+          "title": "Dr. Adam Almuhisen at an international dermatology conference (Arabic)"
+        }
+      ]
     }
   },
   "fonts_en": "https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&family=Noto+Sans:wght@400;500;600;700&display=swap",
@@ -121,5 +144,28 @@
     "whatsapp": "https://wa.me/962798630757",
     "whatsappLabel": "احجز عبر واتساب",
     "compact": true
+  },
+  "homeVideos": {
+    "title": "فيديو",
+    "items": [
+      {
+        "src": "/media/dr-adam-vitiligo-results.mp4",
+        "poster": "/media/dr-adam-vitiligo-results-poster.jpg",
+        "href": "/article/vitiligo-results-dr-adam",
+        "title": "نتائج علاج البهاق مع الدكتور آدم المحيسن"
+      },
+      {
+        "src": "/media/dr-adam-fat-injection.mp4",
+        "poster": "/media/dr-adam-fat-injection-poster.jpg",
+        "href": "/article/fat-injection-hands-neck",
+        "title": "حقن الدهون لليدين والرقبة"
+      },
+      {
+        "src": "/media/dr-adam-conference.mp4",
+        "poster": "/media/dr-adam-conference-poster.jpg",
+        "href": "/article/dr-adam-almuhisen-conferences-training",
+        "title": "الدكتور آدم المحيسن من مؤتمر دولي للجلدية"
+      }
+    ]
   }
 }
