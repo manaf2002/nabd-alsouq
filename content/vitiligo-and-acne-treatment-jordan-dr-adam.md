@@ -8,7 +8,6 @@ date: "2026-12-05T18:10:00+03:00"
 excerpt: "From vitiligo to acne and acne scars, consultant dermatologist Dr. Adam Almuhisen offers a range of treatments based on accurate diagnosis and modern techniques."
 tags: ["vitiligo", "acne", "Adam Almuhisen", "laser", "Amman"]
 author: "Editorial Team"
-featured: true
 image: "/images/news/dr-adam-almuhaisen-portrait.jpg"
 imagePos: "center 22%"
 imageAlt: "Dr. Adam Almuhisen treats vitiligo and acne"

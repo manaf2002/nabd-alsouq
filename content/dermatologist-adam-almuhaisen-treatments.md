@@ -4,7 +4,6 @@ excerpt: "من البهاق إلى حب الشباب وندباته، يقدّم
 tags: ["البهاق", "حب الشباب", "آدم المحيسن", "الليزر", "عمّان"]
 slug: "dermatologist-adam-almuhaisen-treatments"
 category: "health"
-featured: true
 author: "فريق التحرير"
 date: "2026-12-05T18:10:00+03:00"
 image: "/images/news/dr-adam-almuhaisen-portrait.jpg"

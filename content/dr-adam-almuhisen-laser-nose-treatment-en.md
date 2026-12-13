@@ -11,6 +11,7 @@ author: "Editorial Team"
 image: "/media/laser-nose-before-after-front.jpg"
 imageAlt: "Before and after laser nose treatment by Dr. Adam Almuhisen"
 canonical: "https://almadar-new.com/en/article/dr-adam-almuhisen-laser-nose-treatment-en"
+featured: true
 ---
 As dermatology, aesthetics and laser medicine advance rapidly, [Dr. Adam Almuhisen](/en/article/who-is-dr-adam-almuhisen), consultant in dermatology, venereology and laser, continues to offer advanced medical and aesthetic solutions for cases that demand high precision and skill in handling skin tissue.
 

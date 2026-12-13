@@ -8,7 +8,6 @@ date: "2026-12-04T18:35:00+03:00"
 excerpt: "The jump in Nvidia’s stock after Jensen Huang’s return did not last long, as shares fell again amid US investigations and a tough Senate hearing."
 tags: ["Nvidia", "Jensen Huang", "Wall Street", "tech stocks"]
 author: "Editorial Team"
-featured: true
 image: "/images/news/nvidia-hq.jpg"
 imageAlt: "Nvidia logo at the company headquarters"
 ---

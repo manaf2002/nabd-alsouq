@@ -8,7 +8,6 @@ date: "2026-12-12T15:05:00+03:00"
 excerpt: "Nvidia closed at $125.57 after a 5.46% drop, close to its 52-week low, as legal and regulatory issues pile up on the company."
 tags: ["Nvidia", "Nvidia stock", "stock markets", "chips", "Nasdaq"]
 author: "Editorial Team"
-featured: true
 image: "/images/news/nvidia-hq.jpg"
 imageAlt: "Nvidia headquarters"
 ---

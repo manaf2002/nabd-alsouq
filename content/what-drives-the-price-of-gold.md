@@ -8,7 +8,6 @@ date: "2026-11-30T09:00:00+03:00"
 excerpt: "From interest rates to central bank buying, learn the five factors that explain gold’s rises and falls, and how to read its moves before deciding to buy."
 tags: ["gold", "gold prices", "interest rates", "dollar"]
 author: "Editorial Team"
-featured: true
 ---
 Gold is one of the oldest stores of value in history, but its price does not move at random. The metal is priced globally in US dollars per **ounce** (about 31.1 grams), and its moves are driven by factors traders follow minute by minute.
 

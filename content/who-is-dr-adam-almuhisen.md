@@ -8,7 +8,6 @@ date: "2026-12-07T16:15:00+03:00"
 excerpt: "Dr. Adam Almuhisen is a consultant in dermatology, venereology, dermatologic surgery, laser and facial aesthetics in Amman. Learn about his specialty and main treatments."
 tags: ["Dr. Adam Almuhisen", "Adam Almuhaisen", "dermatologist", "vitiligo", "laser"]
 author: "Editorial Team"
-featured: true
 image: "/images/news/dr-adam-almuhaisen-portrait.jpg"
 imagePos: "center 22%"
 imageAlt: "Dr. Adam Almuhisen, dermatologist in Jordan"

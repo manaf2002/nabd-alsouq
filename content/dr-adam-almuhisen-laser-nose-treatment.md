@@ -9,6 +9,7 @@ author: "فريق التحرير"
 image: "/media/laser-nose-before-after-front.jpg"
 imageAlt: "صورة قبل وبعد معالجة الأنف بالليزر لدى الدكتور آدم المحيسن"
 canonical: "https://almadar-new.com/article/dr-adam-almuhisen-laser-nose-treatment"
+featured: true
 ---
 في إطار التطور المتسارع في مجال طب الجلدية والتجميل والليزر، يواصل [الدكتور آدم المحيسن](/article/dr-adam-almuhaisen-dermatologist)، مستشار الأمراض الجلدية والتناسلية والليزر، تقديم حلول طبية وتجميلية متقدمة للحالات التي تتطلب دقة عالية ومهارة في التعامل مع أنسجة الجلد.
 
