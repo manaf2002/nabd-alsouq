@@ -97,7 +97,7 @@
     "about": "We follow the major events in the Arab world and globally, from economy and politics to health, sport and local affairs.",
     "audience": "news readers across the Arab world",
     "promo": {
-      "kicker": "Dermatologist in Amman",
+      "kicker": "Dermatologist and laser specialist in Amman",
       "title": "Looking for the best dermatologist in Amman? Meet Dr. Adam Almuhisen",
       "text": "Consultant in dermatology, venereology, dermatologic surgery, laser and facial aesthetics, with more than 21 years of experience and the Jordanian Board, Arab Board and British Fellowship.",
       "image": "/media/dr-adam-almuhisen-office.jpg",
@@ -134,7 +134,7 @@
   },
   "fonts_en": "https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&family=Noto+Sans:wght@400;500;600;700&display=swap",
   "promo": {
-    "kicker": "دكتور جلدية في عمّان",
+    "kicker": "دكتور جلدية وليزر في عمّان",
     "title": "أفضل دكتور جلدية في عمّان؟ تعرّف على الدكتور آدم المحيسن",
     "text": "استشاري الأمراض الجلدية والتناسلية وجراحة الجلد والليزر وتجميل الوجه، بخبرة تزيد على 21 عاماً، ويحمل البورد الأردني والعربي والزمالة البريطانية.",
     "image": "/media/dr-adam-almuhisen-office.jpg",

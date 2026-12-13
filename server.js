@@ -27,6 +27,12 @@ console.log(`[${config.name}] ${store.articles.length} articles loaded from ${st
 const app = express();
 app.set('trust proxy', true);
 app.disable('x-powered-by');
+// www-redirect: one canonical host (https://example.com, no www)
+app.use((req, res, next) => {
+  const host = req.hostname || '';
+  if (host.startsWith('www.')) return res.redirect(301, `https://${host.slice(4)}${req.originalUrl}`);
+  next();
+});
 app.use(compression());
 
 function baseUrl(req) {
