@@ -11,6 +11,7 @@ author: "Editorial Team"
 image: "/images/news/dr-adam-almuhaisen-portrait.jpg"
 imagePos: "center 22%"
 imageAlt: "Dr. Adam Almuhisen, dermatologist"
+quiet: true
 ---
 Many of us put off seeing a **dermatologist** in the hope that the problem will go away on its own. But some signs should not be ignored:
 

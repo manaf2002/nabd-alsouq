@@ -12,6 +12,7 @@ image: "/media/dr-adam-almuhisen-office.jpg"
 imagePos: "center 30%"
 imageAlt: "Dr. Adam Almuhisen in his office"
 canonical: "https://almadar-new.com/en/article/dr-adam-almuhisen-dead-sea-dermatology"
+quiet: true
 ---
 The second volume of the **Encyclopedia of Jordan's Achievements** devotes two pages to **Dr. Adam Almuhisen**, under the title "Ambassador of Dermatology at the Heart of the Dead Sea", covering his career and his use of nature to treat skin diseases.
 

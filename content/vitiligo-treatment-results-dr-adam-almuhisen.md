@@ -12,6 +12,7 @@ image: "/media/dr-adam-vitiligo-results-poster.jpg"
 imagePos: "center 30%"
 imageAlt: "Vitiligo treatment results with Dr. Adam Almuhisen"
 canonical: "https://almadar-new.com/en/article/vitiligo-treatment-results-dr-adam-almuhisen"
+quiet: true
 ---
 Many **vitiligo** patients feel discouraged after treatments that did not work, and some come to believe their case is **hopeless**. In this video, [Dr. Adam Almuhisen](/en/article/who-is-dr-adam-almuhisen) presents one such case and explains how it improved within a short period of treatment.
 

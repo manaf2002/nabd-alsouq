@@ -9,6 +9,7 @@ tags: ["فراكشنال", "ليزر الفراكشنال", "آثار حب ال�
 image: "/media/dr-adam-almuhisen-clinic-desk.jpg"
 imagePos: "center 55%"
 canonical: "https://almadar-new.com/article/fractional-laser"
+quiet: true
 ---
 **ليزر الفراكشنال (Fractional Laser)** تقنية لتجديد البشرة، تعمل على أجزاء مجهرية صغيرة من الجلد بدل معالجة السطح كاملاً، فيبقى جلد سليم بينها يساعد على **التعافي الأسرع**.
 

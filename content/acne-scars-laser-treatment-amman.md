@@ -10,6 +10,7 @@ slug: "acne-scars-laser-treatment-amman"
 category: "health"
 author: "فريق التحرير"
 canonical: "https://almadar-new.com/article/acne-scars-laser-treatment-amman"
+quiet: true
 ---
 بعد أن يهدأ **حب الشباب**، قد يترك وراءه ندبات أو تصبغات تبقى لسنوات. والخبر الجيد أن تقنيات **الليزر** الحديثة تساعد على تحسين هذه الآثار بشكل ملحوظ.
 

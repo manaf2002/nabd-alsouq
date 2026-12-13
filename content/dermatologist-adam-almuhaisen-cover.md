@@ -9,6 +9,7 @@ image: "/images/news/dr-adam-almuhaisen.jpg"
 imagePos: "center 12%"
 author: "فريق التحرير"
 slug: "dermatologist-adam-almuhaisen-cover"
+quiet: true
 ---
 اختارت **مجلة صحة الأردن (Jordan Health)** الدكتور **آدم المحيسن** ليكون على غلاف عددها **الرابع والستين** (حزيران – آب 2026).
 

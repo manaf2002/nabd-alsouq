@@ -10,6 +10,7 @@ slug: "dermatologist-amman-when-to-visit"
 category: "health"
 author: "فريق التحرير"
 canonical: "https://almadar-new.com/article/dermatologist-amman-when-to-visit"
+quiet: true
 ---
 يبحث كثيرون عن **دكتور جلدية** عندما تبدأ مشكلة في البشرة بالتأثير على حياتهم اليومية. لكن متى تكون زيارة الطبيب ضرورية؟ وكيف تختار الطبيب المناسب؟
 

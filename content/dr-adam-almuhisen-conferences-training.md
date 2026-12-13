@@ -10,6 +10,7 @@ slug: "dr-adam-almuhisen-conferences-training"
 category: "health"
 author: "فريق التحرير"
 canonical: "https://almadar-new.com/article/dr-adam-almuhisen-conferences-training"
+quiet: true
 ---
 لا يقتصر عمل **الدكتور آدم المحيسن** على العيادة؛ فهو يحرص على متابعة أحدث ما يُطرح في **المؤتمرات الدولية** للأمراض الجلدية، وينقل خبرته إلى زملائه من خلال **تدريب الأطباء** على أحدث تقنيات التجميل.
 

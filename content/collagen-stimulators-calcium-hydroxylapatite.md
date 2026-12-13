@@ -12,6 +12,7 @@ image: "/media/dr-adam-almuhisen-lecture.jpg"
 imagePos: "center 25%"
 imageAlt: "Dr. Adam Almuhisen training doctors"
 canonical: "https://almadar-new.com/en/article/collagen-stimulators-calcium-hydroxylapatite"
+quiet: true
 ---
 As we age, **collagen** production drops and the skin loses firmness and volume. This is where **collagen stimulators** come in, and among the best known are **calcium injections**.
 

@@ -10,6 +10,7 @@ imagePos: "center 22%"
 slug: "dr-adam-almuhaisen-dermatologist"
 category: "health"
 author: "فريق التحرير"
+quiet: true
 ---
 **الدكتور آدم المحيسن** (د. ادم المحيسن) **دكتور جلدية** في الأردن، واستشاري في الأمراض الجلدية والتناسلية وجراحة الجلد والليزر وتجميل الوجه.
 

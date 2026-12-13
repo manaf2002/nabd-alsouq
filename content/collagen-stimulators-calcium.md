@@ -9,6 +9,7 @@ tags: ["محفزات الكولاجين", "إبر الكالسيوم", "شد ا�
 image: "/media/dr-adam-almuhisen-lecture.jpg"
 imagePos: "center 25%"
 canonical: "https://almadar-new.com/article/collagen-stimulators-calcium"
+quiet: true
 ---
 مع التقدم في العمر يقل إنتاج **الكولاجين**، فتفقد البشرة شدّها وحجمها. وهنا يأتي دور **محفزات الكولاجين**، ومن أشهرها **إبر الكالسيوم**.
 

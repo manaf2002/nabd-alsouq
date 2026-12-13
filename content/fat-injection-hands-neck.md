@@ -10,6 +10,7 @@ slug: "fat-injection-hands-neck"
 category: "health"
 author: "فريق التحرير"
 canonical: "https://almadar-new.com/article/fat-injection-hands-neck"
+quiet: true
 ---
 مع التقدم في العمر تفقد **اليدان** و**الرقبة** جزءاً من امتلائهما، فتظهر العروق والأوتار والخطوط بشكل أوضح. ومن الحلول الطبيعية لذلك **حقن الدهون الذاتية**، وهو من الخدمات التي يقدّمها [الدكتور آدم المحيسن](/article/dr-adam-almuhaisen-dermatologist) في عيادته.
 

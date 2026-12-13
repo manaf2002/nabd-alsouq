@@ -11,6 +11,7 @@ author: "Editorial Team"
 image: "/images/news/dr-adam-almuhaisen.jpg"
 imagePos: "center 12%"
 imageAlt: "Dr. Adam Almuhisen, consultant dermatologist"
+quiet: true
 ---
 **Jordan Health Magazine** chose **Dr. Adam Almuhisen** for the cover of its **64th issue** (June to August 2026).
 

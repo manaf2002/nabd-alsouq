@@ -10,6 +10,7 @@ slug: "vitiligo-treatment-jordan"
 category: "health"
 author: "فريق التحرير"
 canonical: "https://almadar-new.com/article/vitiligo-treatment-jordan"
+quiet: true
 ---
 **البهاق** حالة جلدية تفقد فيها بعض مناطق الجلد لونها الطبيعي، فتظهر بقع فاتحة أو بيضاء. وهو **غير معدٍ**، لكنه قد يؤثر على ثقة المريض بنفسه، لذلك يبحث كثيرون عن **علاج البهاق في الأردن**.
 

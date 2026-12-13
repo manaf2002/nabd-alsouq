@@ -12,6 +12,7 @@ image: "/images/news/dr-adam-almuhaisen-portrait.jpg"
 imagePos: "center 22%"
 imageAlt: "Dr. Adam Almuhisen, dermatologist in Jordan"
 physician: {"name": "Dr. Adam Almuhisen", "alternateName": ["Adam's Clinic", "عيادة الدكتور آدم المحيسن", "Dr. Adam Almuhaisen", "Adam Almuhisen", "Adam Mohiesen", "الدكتور آدم المحيسن"], "specialty": "Dermatology", "city": "Amman", "country": "JO", "street": "Muhammad Suleiman St., Mecca Mall, Samer Burhum Building, First Floor", "phone": "+962796667616", "sameAs": ["https://dradammohiesen.com/", "https://www.facebook.com/DrAdamAlmuhisen", "https://www.instagram.com/dr_adam_almuhisen", "https://www.youtube.com/channel/UCQxbta7uzI24eb3tSipCgLA"], "services": ["Vitiligo treatment", "NB-UVB phototherapy", "Dead Sea climatotherapy", "Laser scar and tattoo removal", "Autologous fat injection", "Fillers and Botox", "Ozone therapy"]}
+quiet: true
 ---
 **Dr. Adam Almuhisen** (الدكتور آدم المحيسن) is a **dermatologist** in Jordan and a consultant in dermatology and venereology, dermatologic surgery, laser and facial aesthetics.
 

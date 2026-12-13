@@ -12,6 +12,7 @@ image: "/images/news/dr-adam-almuhaisen-portrait.jpg"
 imagePos: "center 22%"
 imageAlt: "Vitiligo Treatment in Jordan: Available Options and When to Start"
 canonical: "https://almadar-new.com/en/article/vitiligo-treatment-in-jordan"
+quiet: true
 ---
 **Vitiligo** is a skin condition in which some areas of skin lose their natural colour, leaving light or white patches. It is **not contagious**, but it can affect self-confidence, which is why many people search for **vitiligo treatment in Jordan**.
 

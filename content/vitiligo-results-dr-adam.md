@@ -10,6 +10,7 @@ slug: "vitiligo-results-dr-adam"
 category: "health"
 author: "فريق التحرير"
 canonical: "https://almadar-new.com/article/vitiligo-results-dr-adam"
+quiet: true
 ---
 يشعر كثير من مرضى **البهاق** بالإحباط بعد تجارب علاجية لم تنجح، حتى يظن بعضهم أن حالتهم **ميؤوس منها**. في هذا الفيديو يعرض [الدكتور آدم المحيسن](/article/dr-adam-almuhaisen-dermatologist) حالة من هذا النوع، ويشرح كيف تحسّنت خلال فترة قصيرة من العلاج.
 

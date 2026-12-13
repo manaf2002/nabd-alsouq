@@ -280,6 +280,7 @@ admin.post('/save', upload.single('imageFile'), (req, res) => {
     imageAlt: String(b.imageAlt || '').trim(),
     tags: String(b.tags || '').split(/[,،]/).map((t) => t.trim()).filter(Boolean),
     featured: Boolean(b.featured),
+    quiet: Boolean(b.quiet),
     sponsored: Boolean(b.sponsored),
     lang: b.lang === 'en' ? 'en' : config.lang,
     translationOf: String(b.translationOf || '').trim(),

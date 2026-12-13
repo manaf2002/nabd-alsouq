@@ -10,6 +10,7 @@ slug: "dr-adam-almuhisen-dead-sea-therapy"
 category: "health"
 author: "فريق التحرير"
 canonical: "https://almadar-new.com/article/dr-adam-almuhisen-dead-sea-therapy"
+quiet: true
 ---
 خصّصت **موسوعة إنجازات الأردن** في جزئها الثاني صفحتين للدكتور **آدم المحيسن** بعنوان «سفير الجلدية في قلب البحر الميت»، تناولت مسيرته وتجربته في توظيف الطبيعة لعلاج الأمراض الجلدية.
 

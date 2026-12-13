@@ -9,6 +9,7 @@ excerpt: "Does tattoo removal hurt? Does it leave a mark? Will the tattoo disapp
 tags: ["tattoo removal", "laser tattoo removal", "tattoo removal questions", "Amman", "Dr. Adam Almuhisen"]
 author: "Editorial Team"
 canonical: "https://almadar-new.com/en/article/tattoo-removal-faq-amman"
+quiet: true
 ---
 Before you start **tattoo removal**, it is natural to have many questions. Here are the most important ones:
 

@@ -9,6 +9,7 @@ excerpt: "Laser is one of the most effective treatments for rosacea redness and 
 tags: ["rosacea laser", "nose rosacea laser", "nose redness", "blood vessels", "Dr. Adam Almuhisen"]
 author: "Editorial Team"
 canonical: "https://almadar-new.com/en/article/laser-for-nose-rosacea"
+quiet: true
 ---
 If **redness on the nose and cheeks** or **visible blood vessels** bother you most about rosacea, **laser** may be the best option, because creams treat bumps and inflammation more than fixed redness.
 

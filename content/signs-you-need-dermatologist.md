@@ -9,6 +9,7 @@ imagePos: "center 22%"
 slug: "signs-you-need-dermatologist"
 category: "health"
 author: "فريق التحرير"
+quiet: true
 ---
 كثير منا يؤجل زيارة **دكتور جلدية** على أمل أن تختفي المشكلة وحدها. لكن بعض العلامات لا يجب تجاهلها:
 

@@ -9,6 +9,7 @@ tags: ["أفضل طبيب جلدية", "أفضل دكتور جلدية في عم
 image: "/media/dr-adam-almuhisen-clinic-desk.jpg"
 imagePos: "center 55%"
 canonical: "https://almadar-new.com/article/best-dermatologist-amman"
+quiet: true
 ---
 عندما يبحث الناس عن **أفضل دكتور جلدية في عمّان** أو **أفضل طبيب جلدية**، فهم في الحقيقة يبحثون عن الطبيب الأنسب لحالتهم. ولا يوجد «أفضل» واحد للجميع، لكن هناك معايير واضحة تساعدك على الاختيار.
 

@@ -12,6 +12,7 @@ image: "/media/dr-adam-almuhisen-office.jpg"
 imagePos: "center 30%"
 imageAlt: "Dr. Adam Almuhisen in his office"
 canonical: "https://almadar-new.com/en/article/dermatologist-amman-when-to-visit-guide"
+quiet: true
 ---
 Many people look for a **dermatologist** when a skin problem starts to affect their daily life. But when is a visit really necessary, and how do you choose the right doctor?
 

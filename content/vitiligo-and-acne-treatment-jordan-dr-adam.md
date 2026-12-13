@@ -11,6 +11,7 @@ author: "Editorial Team"
 image: "/images/news/dr-adam-almuhaisen-portrait.jpg"
 imagePos: "center 22%"
 imageAlt: "Dr. Adam Almuhisen treats vitiligo and acne"
+quiet: true
 ---
 Many **vitiligo** and **acne** patients look for a doctor who combines experience with modern techniques. One of the specialists in this field in Jordan is **Dr. Adam Almuhisen**, consultant in dermatology and venereology, dermatologic surgery, laser and facial aesthetics.
 
