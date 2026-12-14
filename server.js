@@ -31,6 +31,8 @@ app.disable('x-powered-by');
 app.use((req, res, next) => {
   const host = req.hostname || '';
   if (host.startsWith('www.')) return res.redirect(301, `https://${host.slice(4)}${req.originalUrl}`);
+  // old Railway address -> the site's own domain (keeps SEO on one host)
+  if (config.url && host.endsWith('.up.railway.app')) return res.redirect(301, `${config.url.replace(/\/+$/, '')}${req.originalUrl}`);
   next();
 });
 app.use(compression());
