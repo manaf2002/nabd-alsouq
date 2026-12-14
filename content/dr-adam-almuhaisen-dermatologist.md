@@ -2,9 +2,9 @@
 title: "من هو الدكتور آدم المحيسن؟ دكتور جلدية وليزر في الأردن"
 date: "2026-12-07T16:15:00+03:00"
 excerpt: "الدكتور آدم المحيسن استشاري الأمراض الجلدية والتناسلية وجراحة الجلد والليزر وتجميل الوجه في عمّان. تعرّف على تخصصه وأبرز العلاجات التي يقدّمها."
-tags: ["الدكتور آدم المحيسن", "ادم المحيسن", "دكتور جلدية", "البهاق", "ليزر"]
+tags: ["الدكتور آدم المحيسن", "ادم المحيسن", "دكتور جلدية", "البهاق", "ليزر", "اخصائي جلدية", "مستشار جلدية", "امراض جلدية", "دكتور ادم"]
 imageAlt: "الدكتور آدم المحيسن"
-physician: {"name": "الدكتور آدم المحيسن", "alternateName": ["Adam's Clinic", "عيادة الدكتور آدم المحيسن", "د. آدم المحيسن", "ادم المحيسن", "دكتور ادم المحيسن", "Dr. Adam Almuhisen"], "specialty": "Dermatology", "city": "Amman", "country": "JO", "street": "شارع محمد سليمان، مكة مول، عمارة سامر برهم، الطابق الأول", "phone": "+962796667616", "sameAs": ["https://dradammohiesen.com/", "https://www.facebook.com/DrAdamAlmuhisen", "https://www.instagram.com/dr_adam_almuhisen", "https://www.youtube.com/channel/UCQxbta7uzI24eb3tSipCgLA"], "services": ["علاج البهاق", "العلاج الضوئي NB-UVB", "العلاج بمناخ البحر الميت", "الليزر العلاجي للندبات وإزالة الوشم", "حقن الدهون الذاتية", "الفيلر والبوتوكس", "العلاج بالأوزون"]}
+physician: {"name": "الدكتور آدم المحيسن", "alternateName": ["Adam's Clinic", "عيادة الدكتور آدم المحيسن", "د. آدم المحيسن", "ادم المحيسن", "دكتور ادم المحيسن", "Dr. Adam Almuhisen", "الدكتور آدم المحيسن", "دكتور آدم المحيسن", "آدم المحيسن", "أدم المحيسن", "ادم محيسن", "آدم محيسن", "د. ادم", "دكتور آدم", "دكتور ادم", "Dr Adam", "Dr. Adam Almuhaisen", "Dr Adam Almohiesen", "Dr Adam Mohiesen", "Adam Almuhisen", "Adam Mohiesen", "Adam Almohiesen"], "specialty": "Dermatology", "city": "Amman", "country": "JO", "street": "شارع محمد سليمان، مكة مول، عمارة سامر برهم، الطابق الأول", "phone": "+962796667616", "sameAs": ["https://dradammohiesen.com/", "https://www.facebook.com/DrAdamAlmuhisen", "https://www.instagram.com/dr_adam_almuhisen", "https://www.youtube.com/channel/UCQxbta7uzI24eb3tSipCgLA"], "services": ["علاج الصدفية", "علاج البهاق", "علاج حب الشباب", "العلاج الضوئي NB-UVB", "العلاج بمناخ البحر الميت", "ليزر CO2 الفراكشنال", "علاج الندب", "إزالة الوشم بالليزر", "حقن الدهون الذاتية", "حقن الفلر والبوتكس", "محفزات الكولاجين", "العلاج بالأوزون"]}
 image: "/images/news/dr-adam-almuhaisen-portrait.jpg"
 imagePos: "center 22%"
 slug: "dr-adam-almuhaisen-dermatologist"
@@ -13,6 +13,8 @@ author: "فريق التحرير"
 quiet: true
 ---
 **الدكتور آدم المحيسن** (د. ادم المحيسن) **دكتور جلدية** في الأردن، واستشاري في الأمراض الجلدية والتناسلية وجراحة الجلد والليزر وتجميل الوجه.
+
+يُكتب اسمه أيضاً: ادم المحيسن، أدم المحيسن، ادم محيسن، Dr. Adam Almuhisen، Dr Adam Almohiesen وAdam Mohiesen.
 
 ## المؤهلات والخبرة
 
@@ -51,6 +53,14 @@ quiet: true
 - [كيف تختار أفضل طبيب جلدية في عمّان؟](/article/best-dermatologist-amman) · [علاج وردية الأنف](/article/rosacea-nose-treatment) · [إزالة الوشم بالليزر](/article/tattoo-removal-laser-amman) · [الفراكشنال ليزر](/article/fractional-laser) · [محفزات الكولاجين](/article/collagen-stimulators-calcium)
 
 ---
+
+## مواضيع جلدية يشرحها
+
+- [الصدفية والبحر الميت](/article/psoriasis-dead-sea-climatotherapy)
+- [أخطاء تجعل حب الشباب أسوأ](/article/acne-common-mistakes)
+- [خيارات علاج الندب والفراكشنال](/article/scar-treatment-options)
+- [أسئلة قبل حقن الفلر والبوتكس](/article/filler-botox-safety-questions)
+- [حقن الدهون أم الفلر؟](/article/fat-transfer-vs-filler)
 
 ## للحجز والتواصل مع الدكتور آدم المحيسن
 
